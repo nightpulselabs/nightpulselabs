@@ -6,7 +6,7 @@
 
 **Lean, self-hosted IT-Ops, SecOps & NOC tools — built for sysadmins who hate SaaS bloat.**
 
-> One-time purchase · Full source code · Zero subscriptions · Zero telemetry · Runs 100% locally
+> One-time purchase · Full source code · Zero subscriptions · Zero telemetry · Runs 100% locally · Preview all EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**
 
 ---
 
@@ -23,14 +23,18 @@
 
 ### 🚀 Self-Hosted Pro Tools (One-Time Purchase · Full Source)
 
-Want a full web dashboard, wallboard mode, alerting, or multi-tenant reporting?
+Want a full web dashboard, wallboard mode, alerting, or multi-tenant reporting? Preview all bilingual EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**.
+
+> **🎁 Nightpulse IT-Ops & SecOps Complete Bundle — `$49` (Save $27 / 35% off all 4 tools)**
+> Get all 4 self-hosted tools + bilingual EN & DE PDF/DOCX manuals in one package: [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle)
 
 | Product | Price | Highlights | Get it |
 | --- | --- | --- | --- |
+| **Complete Bundle (All 4 Tools)** | **`$49`** *(save $27)* | All 4 self-hosted IT-Ops, SecOps & NOC tools + EN/DE manuals (35% off `$76` total) | [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle) |
 | **M365 Service Health Live-Ticker** | `$19` | Dark-mode 16:9 / 21:9 NOC wallboard, marquee ticker, EN/DE reports, Docker/Win/Pi | [Gumroad](https://nightpulselabs.gumroad.com/l/m365-service-health-ticker) · [itch.io](https://nightpulselab.itch.io/m365-service-health-ticker) |
 | **Daily SecOps Brief** | `$19` | Automated morning CVE & security briefing matched against your `tech_stack.json` | [Gumroad](https://nightpulselabs.gumroad.com/l/daily-secops-brief) · [itch.io](https://nightpulselab.itch.io/daily-secops-brief) |
 | **Entra ID & SSL Expiry Radar** | `$29` | Monitor Entra ID app secrets, SAML certs & multi-tenant SSL with 60/30/14/7d alerts | [Gumroad](https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar) · [itch.io](https://nightpulselab.itch.io/entra-ssl-expiry-radar) |
-| **Nightpulse Command Tab** | `$9` | Local-first dark new-tab dashboard with app tiles, custom colors & quick notes | [Gumroad](https://nightpulselabs.gumroad.com/l/command-tab) · [itch.io](https://nightpulselab.itch.io/command-tab) |
+| **Nightpulse Command Tab (v1.2.0)** | `$9` | Local-first dark new-tab dashboard with app tiles, Ctrl+V screenshot notes, and built-in Obsidian & Notion sync | [Gumroad](https://nightpulselabs.gumroad.com/l/command-tab) · [itch.io](https://nightpulselab.itch.io/command-tab) |
 
 ---
 
