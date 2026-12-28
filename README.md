@@ -14,6 +14,7 @@
 
 | Tool | Stack | What it does |
 | --- | --- | --- |
+| **[ad-entra-quickcheck-cli](https://github.com/nightpulselabs/ad-entra-quickcheck-cli)** | PowerShell | 10 core read-only Active Directory & Mail DNS (SPF/DMARC) security checks |
 | **[m365-service-health-cli](https://github.com/nightpulselabs/m365-service-health-cli)** | PowerShell | Check Microsoft 365 Service Health directly via Microsoft Graph API |
 | **[nvd-cve-check-cli](https://github.com/nightpulselabs/nvd-cve-check-cli)** | PowerShell | Query recent HIGH/CRITICAL CVEs from the NIST NVD API v2.0 |
 | **[ssl-expiry-check-cli](https://github.com/nightpulselabs/ssl-expiry-check-cli)** | Node.js 18+ | Check SSL/TLS certificate expiry dates via direct TLS handshake |
@@ -21,15 +22,19 @@
 
 ---
 
-### 🚀 Self-Hosted Pro Tools (One-Time Purchase · Full Source)
+### 🚀 Flagship & Self-Hosted Pro Tools (One-Time Purchase · Full Source)
 
-Want a full web dashboard, wallboard mode, alerting, or multi-tenant reporting? Preview all bilingual EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**.
+Want a full security audit suite, web dashboard, wallboard mode, alerting, or multi-tenant reporting? Preview all bilingual EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**.
+
+> **🏆 NEW FLAGSHIP: [AD & Entra Identity Health Check (v1.0.0)](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) — `$79 Standard` / `$249 MSP White-Label`**
+> 60 strictly read-only security checks across On-Premises AD, Entra ID, Exchange Online & Hybrid Sync — native Windows Desktop GUI, interactive EN/DE HTML report + automatic A4 management PDF, EU NIS2 / CH-DSG / ISO 27001:2022 mapping, custom company logo branding & MSP batch runner: [Details & Manuals](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check) · [itch.io](https://nightpulselab.itch.io/ad-entra-identity-health-check)
 
 > **🎁 Nightpulse IT-Ops & SecOps Complete Bundle — `$49` (Save $27 / 35% off all 4 tools)**
 > Get all 4 self-hosted tools + bilingual EN & DE PDF/DOCX manuals in one package: [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle)
 
 | Product | Price | Highlights | Get it |
 | --- | --- | --- | --- |
+| **[AD & Entra Identity Health Check (v1.0.0)](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html)** | **`$79`** / **`$249`** MSP | **Flagship:** 60 read-only checks (AD, Entra ID, Exchange Online, Hybrid), native Windows GUI, EN/DE HTML + auto-PDF, NIS2/CH-DSG/ISO 27001 mapping & MSP white-label | [Details](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check) · [itch.io](https://nightpulselab.itch.io/ad-entra-identity-health-check) |
 | **Complete Bundle (All 4 Tools)** | **`$49`** *(save $27)* | All 4 self-hosted IT-Ops, SecOps & NOC tools + EN/DE manuals (35% off `$76` total) | [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle) |
 | **M365 Service Health Live-Ticker** | `$19` | Dark-mode 16:9 / 21:9 NOC wallboard, marquee ticker, EN/DE reports, Docker/Win/Pi | [Gumroad](https://nightpulselabs.gumroad.com/l/m365-service-health-ticker) · [itch.io](https://nightpulselab.itch.io/m365-service-health-ticker) |
 | **Daily SecOps Brief** | `$19` | Automated morning CVE & security briefing matched against your `tech_stack.json` | [Gumroad](https://nightpulselabs.gumroad.com/l/daily-secops-brief) · [itch.io](https://nightpulselab.itch.io/daily-secops-brief) |
