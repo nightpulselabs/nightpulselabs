@@ -57,6 +57,7 @@ Want a full security audit suite, web dashboard, wallboard mode, alerting, or mu
 | **[SMB Security & Compliance Policy Kit (G2)](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html)** | **`$59`** / **`$149`** MSP | 6 NIS2 / ISO 27001 / Swiss revDSG policies, Onboarding/Offboarding SOP, Hardware Handover form, Cyber-Insurance Audit Checklist & 3 CSV registers | [Details & Preview](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/smb-compliance-policy-kit) |
 | **Documentation Bundle (G1 + G2)** | **`$79`** / **`$199`** MSP | Both bilingual EN/DE documentation kits combined (~20% off) | [Gumroad](https://nightpulselabs.gumroad.com/l/security-compliance-doc-bundle) |
 | **NIS2 & Cyber-Insurance Complete Audit Pack** | **`$139`** / **`$349`** MSP | Technical 60-Point AD/Entra Audit Tool + Playbooks (G1) + Policies (G2) | [Gumroad](https://nightpulselabs.gumroad.com/l/nis2-complete-audit-pack) |
+| **[Sysadmin Second Brain — Obsidian Vault (G3)](https://nightpulselabs.com/guides/sysadmin-second-brain.html)** | **`$29`** / **`$79`** MSP | 100% local-first IT-Ops Obsidian Vault (38 EN/DE notes, server cards, VLAN map, change log, SSL tracker, 3 runbooks, 5 templates & 4 CSV trackers) | [Details & Preview](https://nightpulselabs.com/guides/sysadmin-second-brain.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/sysadmin-second-brain) |
 
 ---
 
