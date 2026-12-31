@@ -10,7 +10,7 @@
 
 ---
 
-### 🛠️ Free Open-Source CLI Tools (MIT · Zero Dependencies)
+### 🛠️ Free Open-Source Tools & Checklists (MIT) (MIT · Zero Dependencies)
 
 | Tool | Stack | What it does |
 | --- | --- | --- |
@@ -19,6 +19,7 @@
 | **[nvd-cve-check-cli](https://github.com/nightpulselabs/nvd-cve-check-cli)** | PowerShell | Query recent HIGH/CRITICAL CVEs from the NIST NVD API v2.0 |
 | **[ssl-expiry-check-cli](https://github.com/nightpulselabs/ssl-expiry-check-cli)** | Node.js 18+ | Check SSL/TLS certificate expiry dates via direct TLS handshake |
 | **[nightpulse-releases](https://github.com/nightpulselabs/nightpulse-releases)** | JSON | Read-only release manifest (`versions.json`) for manual, telemetry-free update checks |
+| **[it-incident-response-checklist](https://github.com/nightpulselabs/it-incident-response-checklist)** | Markdown / CSV | Free offline Golden-Hour IT Incident Response Master Checklist (EN + DE) & Emergency Contacts CSV |
 
 ---
 
