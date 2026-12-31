@@ -43,6 +43,22 @@ Want a full security audit suite, web dashboard, wallboard mode, alerting, or mu
 
 ---
 
+### 📚 Guides & Templates — Offline Playbooks & Compliance Kits (EN + DE)
+
+100% offline, bilingual (**English + German**), delivered as **Print-Ready A4 PDFs**, **Editable Word (`.docx`)**, **Local-First Obsidian Vaults**, and **Excel-Ready CSVs** — available as Single-Org Standard or **100% Unbranded MSP White-Label**.
+
+> **🛡️ NEW: NIS2 & Cyber-Insurance Complete Audit Pack — `$139 Standard` / `$349 MSP` (Save up to 30%)**
+> Flagship 60-Point AD & Entra Identity Health Check + IT Incident Response Playbook Kit (G1) + SMB Security & Compliance Policy Kit (G2): [Gumroad](https://nightpulselabs.gumroad.com/l/nis2-complete-audit-pack)
+
+| Kit / Bundle | Price | Highlights | Get it |
+| --- | --- | --- | --- |
+| **[IT Incident Response Playbook Kit (G1)](https://nightpulselabs.com/guides/incident-response-playbook-kit.html)** | **`$39`** / **`$99`** MSP | 6 P1/P2 technical playbooks (Ransomware, M365/Entra, AD/KRBTGT, BEC, SSL/SAML, Clean-Room DR), Golden-Hour Checklist & 5 Comms / 24h–72h NIS2, GDPR & Swiss revDSG templates | [Details & Preview](https://nightpulselabs.com/guides/incident-response-playbook-kit.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/incident-response-playbook-kit) |
+| **[SMB Security & Compliance Policy Kit (G2)](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html)** | **`$59`** / **`$149`** MSP | 6 NIS2 / ISO 27001 / Swiss revDSG policies, Onboarding/Offboarding SOP, Hardware Handover form, Cyber-Insurance Audit Checklist & 3 CSV registers | [Details & Preview](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/smb-compliance-policy-kit) |
+| **Documentation Bundle (G1 + G2)** | **`$79`** / **`$199`** MSP | Both bilingual EN/DE documentation kits combined (~20% off) | [Gumroad](https://nightpulselabs.gumroad.com/l/security-compliance-doc-bundle) |
+| **NIS2 & Cyber-Insurance Complete Audit Pack** | **`$139`** / **`$349`** MSP | Technical 60-Point AD/Entra Audit Tool + Playbooks (G1) + Policies (G2) | [Gumroad](https://nightpulselabs.gumroad.com/l/nis2-complete-audit-pack) |
+
+---
+
 ### 🧭 Engineering Principles
 
 - **100% Local & Private:** Your data never leaves your network. No external CDNs, no background phone-home.
