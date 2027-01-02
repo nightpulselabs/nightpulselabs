@@ -1,74 +1,46 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Nightpulse Labs" width="100%" />
-</p>
+# Nightpulse Labs
 
-# ⚡ Nightpulse Labs
+**Lightweight, self-hosted IT Operations, SecOps & Compliance tools.**
+One-time purchases · Full readable source code · Zero subscriptions · Zero telemetry · Bilingual **EN + DE** manuals.
 
-**Lean, self-hosted IT-Ops, SecOps & NOC tools — built for sysadmins who hate SaaS bloat.**
-
-> One-time purchase · Full source code · Zero subscriptions · Zero telemetry · Runs 100% locally · Preview all EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**
+🌐 **Website:** [nightpulselabs.com](https://nightpulselabs.com) · 🛒 **Gumroad:** [nightpulselabs.gumroad.com](https://nightpulselabs.gumroad.com) · 🎮 **itch.io:** [nightpulselab.itch.io](https://nightpulselab.itch.io) · 𝕏 **X:** [@NightpulseLabs](https://x.com/NightpulseLabs)
 
 ---
 
-### 🛠️ Free Open-Source Tools & Checklists (MIT) (MIT · Zero Dependencies)
+## Flagship Auditors (100% Read-Only · WPF GUI + Auto-PDF · Standard & MSP)
 
-| Tool | Stack | What it does |
-| --- | --- | --- |
-| **[ad-entra-quickcheck-cli](https://github.com/nightpulselabs/ad-entra-quickcheck-cli)** | PowerShell | 10 core read-only Active Directory & Mail DNS (SPF/DMARC) security checks |
-| **[m365-service-health-cli](https://github.com/nightpulselabs/m365-service-health-cli)** | PowerShell | Check Microsoft 365 Service Health directly via Microsoft Graph API |
-| **[nvd-cve-check-cli](https://github.com/nightpulselabs/nvd-cve-check-cli)** | PowerShell | Query recent HIGH/CRITICAL CVEs from the NIST NVD API v2.0 |
-| **[ssl-expiry-check-cli](https://github.com/nightpulselabs/ssl-expiry-check-cli)** | Node.js 18+ | Check SSL/TLS certificate expiry dates via direct TLS handshake |
-| **[nightpulse-releases](https://github.com/nightpulselabs/nightpulse-releases)** | JSON | Read-only release manifest (`versions.json`) for manual, telemetry-free update checks |
-| **[it-incident-response-checklist](https://github.com/nightpulselabs/it-incident-response-checklist)** | Markdown / CSV | Free offline Golden-Hour IT Incident Response Master Checklist (EN + DE) & Emergency Contacts CSV |
-
----
-
-### 🚀 Flagship & Self-Hosted Pro Tools (One-Time Purchase · Full Source)
-
-Want a full security audit suite, web dashboard, wallboard mode, alerting, or multi-tenant reporting? Preview all bilingual EN/DE manuals at **[nightpulselabs.com](https://nightpulselabs.com)**.
-
-> **🏆 NEW FLAGSHIP: [AD & Entra Identity Health Check (v1.0.0)](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) — `$79 Standard` / `$249 MSP White-Label`**
-> 60 strictly read-only security checks across On-Premises AD, Entra ID, Exchange Online & Hybrid Sync — native Windows Desktop GUI, interactive EN/DE HTML report + automatic A4 management PDF, EU NIS2 / CH-DSG / ISO 27001:2022 mapping, custom company logo branding & MSP batch runner: [Details & Manuals](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check) · [itch.io](https://nightpulselab.itch.io/ad-entra-identity-health-check)
-
-> **🎁 Nightpulse IT-Ops & SecOps Complete Bundle — `$49` (Save $27 / 35% off all 4 tools)**
-> Get all 4 self-hosted tools + bilingual EN & DE PDF/DOCX manuals in one package: [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle)
-
-| Product | Price | Highlights | Get it |
+| Tool | Version | Highlights | Shop |
 | --- | --- | --- | --- |
-| **[AD & Entra Identity Health Check (v1.0.0)](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html)** | **`$79`** / **`$249`** MSP | **Flagship:** 60 read-only checks (AD, Entra ID, Exchange Online, Hybrid), native Windows GUI, EN/DE HTML + auto-PDF, NIS2/CH-DSG/ISO 27001 mapping & MSP white-label | [Details](https://nightpulselabs.com/tools/ad-entra-identity-health-check.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check) · [itch.io](https://nightpulselab.itch.io/ad-entra-identity-health-check) |
-| **Complete Bundle (All 4 Tools)** | **`$49`** *(save $27)* | All 4 self-hosted IT-Ops, SecOps & NOC tools + EN/DE manuals (35% off `$76` total) | [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle) |
-| **M365 Service Health Live-Ticker** | `$19` | Dark-mode 16:9 / 21:9 NOC wallboard, marquee ticker, EN/DE reports, Docker/Win/Pi | [Gumroad](https://nightpulselabs.gumroad.com/l/m365-service-health-ticker) · [itch.io](https://nightpulselab.itch.io/m365-service-health-ticker) |
-| **Daily SecOps Brief** | `$19` | Automated morning CVE & security briefing matched against your `tech_stack.json` | [Gumroad](https://nightpulselabs.gumroad.com/l/daily-secops-brief) · [itch.io](https://nightpulselab.itch.io/daily-secops-brief) |
-| **Entra ID & SSL Expiry Radar** | `$29` | Monitor Entra ID app secrets, SAML certs & multi-tenant SSL with 60/30/14/7d alerts | [Gumroad](https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar) · [itch.io](https://nightpulselab.itch.io/entra-ssl-expiry-radar) |
-| **Nightpulse Command Tab (v1.2.0)** | `$9` | Local-first dark new-tab dashboard with app tiles, Ctrl+V screenshot notes, and built-in Obsidian & Notion sync | [Gumroad](https://nightpulselabs.gumroad.com/l/command-tab) · [itch.io](https://nightpulselab.itch.io/command-tab) |
+| **AD & Entra Identity Health Check** | `v1.0.0` | 60 checks (AD, Entra ID, EXO, Hybrid) · NIS2 / ISO 27001 / revDSG | [Gumroad](https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check) · [itch.io](https://nightpulselab.itch.io/ad-entra-identity-health-check) |
+| **M365 License & Cost-Saver Auditor** | `v1.0.1` | Read-only Graph ROI audit (USD/EUR/CHF) for idle E3/E5/Copilot waste | [Gumroad](https://nightpulselabs.gumroad.com/l/m365-license-cost-saver-auditor) · [itch.io](https://nightpulselab.itch.io/m365-license-cost-saver-auditor) |
+| **Windows Server & Endpoint Baseline & Asset Auditor** | `v1.0.2` | 16 CIS/NIS2/BSI checks + Mini-ITAM (Local & WinRM Fleet) | [Gumroad](https://nightpulselabs.gumroad.com/l/windows-server-endpoint-baseline-auditor) · [itch.io](https://nightpulselab.itch.io/windows-server-endpoint-baseline-auditor) |
+| **Backup & DR Readiness Auditor** | `v1.0.2` | 12 3-2-1-1-0 checks (Veeam/WinBackup/M365) + Cyber-Insurance Proof PDF | [Gumroad](https://nightpulselabs.gumroad.com/l/backup-dr-readiness-auditor) · [itch.io](https://nightpulselab.itch.io/backup-dr-readiness-auditor) |
+
+> 💡 **Complete Flagship Audit Suite (All 4 Auditors):** `$229 Standard` / `$699 MSP` (Save up to 30%) → [Gumroad](https://nightpulselabs.gumroad.com/l/complete-flagship-audit-suite) · [itch.io](https://itch.io/s/255622/nightpulse-complete-flagship-audit-suite-58)
 
 ---
 
-### 📚 Guides & Templates — Offline Playbooks & Compliance Kits (EN + DE)
+## Self-Hosted Pro Tools (`$9` – `$29` · Complete Bundle `$49`)
 
-100% offline, bilingual (**English + German**), delivered as **Print-Ready A4 PDFs**, **Editable Word (`.docx`)**, **Local-First Obsidian Vaults**, and **Excel-Ready CSVs** — available as Single-Org Standard or **100% Unbranded MSP White-Label**.
-
-> **🛡️ NEW: NIS2 & Cyber-Insurance Complete Audit Pack — `$139 Standard` / `$349 MSP` (Save up to 30%)**
-> Flagship 60-Point AD & Entra Identity Health Check + IT Incident Response Playbook Kit (G1) + SMB Security & Compliance Policy Kit (G2): [Gumroad](https://nightpulselabs.gumroad.com/l/nis2-complete-audit-pack)
-
-| Kit / Bundle | Price | Highlights | Get it |
-| --- | --- | --- | --- |
-| **[IT Incident Response Playbook Kit (G1)](https://nightpulselabs.com/guides/incident-response-playbook-kit.html)** | **`$39`** / **`$99`** MSP | 6 P1/P2 technical playbooks (Ransomware, M365/Entra, AD/KRBTGT, BEC, SSL/SAML, Clean-Room DR), Golden-Hour Checklist & 5 Comms / 24h–72h NIS2, GDPR & Swiss revDSG templates | [Details & Preview](https://nightpulselabs.com/guides/incident-response-playbook-kit.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/incident-response-playbook-kit) |
-| **[SMB Security & Compliance Policy Kit (G2)](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html)** | **`$59`** / **`$149`** MSP | 6 NIS2 / ISO 27001 / Swiss revDSG policies, Onboarding/Offboarding SOP, Hardware Handover form, Cyber-Insurance Audit Checklist & 3 CSV registers | [Details & Preview](https://nightpulselabs.com/guides/smb-compliance-policy-kit.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/smb-compliance-policy-kit) |
-| **Documentation Bundle (G1 + G2)** | **`$79`** / **`$199`** MSP | Both bilingual EN/DE documentation kits combined (~20% off) | [Gumroad](https://nightpulselabs.gumroad.com/l/security-compliance-doc-bundle) |
-| **NIS2 & Cyber-Insurance Complete Audit Pack** | **`$139`** / **`$349`** MSP | Technical 60-Point AD/Entra Audit Tool + Playbooks (G1) + Policies (G2) | [Gumroad](https://nightpulselabs.gumroad.com/l/nis2-complete-audit-pack) |
-| **[Sysadmin Second Brain — Obsidian Vault (G3)](https://nightpulselabs.com/guides/sysadmin-second-brain.html)** | **`$29`** / **`$79`** MSP | 100% local-first IT-Ops Obsidian Vault (38 EN/DE notes, server cards, VLAN map, change log, SSL tracker, 3 runbooks, 5 templates & 4 CSV trackers) | [Details & Preview](https://nightpulselabs.com/guides/sysadmin-second-brain.html) · [Gumroad](https://nightpulselabs.gumroad.com/l/sysadmin-second-brain) |
+- **Entra ID & SSL Expiry Radar** (`v1.1.0` · `$29`) — Self-hosted secret & certificate expiry monitor ([Gumroad](https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar))
+- **M365 Service Health Live-Ticker** (`v1.1.0` · `$19`) — Dark-mode NOC wallboard & EN/DE reports ([Gumroad](https://nightpulselabs.gumroad.com/l/m365-service-health-ticker))
+- **Daily SecOps Brief** (`v1.1.0` · `$19`) — Automated CVE & tech-stack morning briefing ([Gumroad](https://nightpulselabs.gumroad.com/l/daily-secops-brief))
+- **Nightpulse Command Tab** (`v1.2.0` · `$9`) — Local-first new tab, app launcher & Obsidian/Notion notes ([Gumroad](https://nightpulselabs.gumroad.com/l/command-tab))
+- **IT-Ops & SecOps Complete Bundle (All 4):** `$49` (Save 35%) → [Gumroad](https://nightpulselabs.gumroad.com/l/nightpulse-complete-bundle) · [itch.io](https://itch.io/s/250445/nightpulse-it-ops-secops-complete-bundle)
 
 ---
 
-### 🧭 Engineering Principles
+## Bilingual Guides & Templates (EN + DE · PDF, DOCX, Obsidian & CSV)
 
-- **100% Local & Private:** Your data never leaves your network. No external CDNs, no background phone-home.
-- **No Lock-In:** Pay once, own the full source code, run on Docker, Windows, Linux, or Raspberry Pi.
-- **Swiss-Crafted Precision:** Built for real-world IT operations, minimal dependencies, fast setup.
+- **G1 — IT Incident Response Playbook Kit** (`$39 / $99 MSP`) · [Gumroad](https://nightpulselabs.gumroad.com/l/incident-response-playbook-kit)
+- **G2 — SMB Security & Compliance Policy Kit** (`$59 / $149 MSP`) · [Gumroad](https://nightpulselabs.gumroad.com/l/smb-compliance-policy-kit)
+- **G3 — Sysadmin Second Brain — Obsidian Vault** (`$29 / $79 MSP`) · [Gumroad](https://nightpulselabs.gumroad.com/l/sysadmin-second-brain)
+- **G4 — M365 & AD Hardening Field Guide** (`$29 / $79 MSP`) · [Gumroad](https://nightpulselabs.gumroad.com/l/m365-ad-hardening-field-guide)
+- **G5 — IT-Ops SOP & Checklist Pack** (`$29 / $79 MSP`) · [Gumroad](https://nightpulselabs.gumroad.com/l/it-ops-sop-checklist-pack)
+- **Complete IT-Ops & Compliance Docs Bundle (All 5 Kits):** `$129 Standard` / `$329 MSP` (Save up to 32%) → [Gumroad](https://nightpulselabs.gumroad.com/l/complete-it-ops-docs-bundle) · [itch.io](https://itch.io/s/255623/nightpulse-complete-it-ops-compliance-docs-bundle-g1g5)
 
 ---
 
-### 🔗 Links
+## Free Open-Source Teaser CLIs (MIT)
 
-[Website](https://nightpulselabs.com) · [Gumroad](https://nightpulselabs.gumroad.com) · [itch.io](https://nightpulselab.itch.io) · [X (@NightpulseLabs)](https://x.com/NightpulseLabs) · [Reddit (u/Nightpulse_Labs)](https://www.reddit.com/user/Nightpulse_Labs/) · `info@nightpulselabs.com`
+- [`ad-entra-quickcheck-cli`](https://github.com/nightpulselabs/ad-entra-quickcheck-cli) · [`m365-service-health-cli`](https://github.com/nightpulselabs/m365-service-health-cli) · [`nvd-cve-check-cli`](https://github.com/nightpulselabs/nvd-cve-check-cli) · [`ssl-expiry-check-cli`](https://github.com/nightpulselabs/ssl-expiry-check-cli) · [`it-incident-response-checklist`](https://github.com/nightpulselabs/it-incident-response-checklist)
